@@ -4,6 +4,13 @@
 
 <p align="center"><b><i>Mario Super Sluggers</i> (Wii) recompiled to run natively.</b></p>
 
+<p align="center">
+  <b><a href="https://github.com/adriadam10/sluggers-recomp/releases">Releases</a></b> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="https://github.com/adriadam10/sluggers-recomp/issues">Issues</a> ·
+  <a href="docs/">Docs</a>
+</p>
+
 You need your own copy of the game, dumped from your own console: nothing of the game is in this repository or its
 releases. Not affiliated with or endorsed by the game's publisher.
 
@@ -29,7 +36,7 @@ The first time, the program compiles the game's code on your PC. It uses the Rus
 if you have none, it downloads one just for that and removes it afterwards. You install nothing. It takes some minutes, and is done
 again only when an update changes how the code is made.
 
-**Easy Setup**: install it from [RecompLauncher](https://recomplauncher.com), pick your copy and press Play.
+**Easy Setup**: install it from [RecompLauncher](https://recomplauncher.com/game/sluggers-recomp), pick your copy and press Play.
 The launcher brings the updates and keeps your saves.
 
 **On its own**: download the file for your system from the [releases](https://github.com/adriadam10/sluggers-recomp/releases) and open
