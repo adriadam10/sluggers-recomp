@@ -2,13 +2,18 @@
 
 For players: what changed in each release.
 
-## Unreleased
+## 1.1.0
+
+**The game's pictures show the buttons of what you play with**: your gamepad's or your keyboard's, instead of the Wii Remote's. The game
+got ready by 1.0.0 is still good: there is nothing to prepare again.
 
 ### Changes
 
 - The buttons in the game's pictures are those of what you play with: an Xbox, PlayStation, Nintendo Switch or Steam controller, or the
   keyboard and mouse, and they change as you pick up another. In a match, where 2 and A change places, they are the ones to press.
   "Buttons shown", in the settings and in the menu while playing, keeps one kind, or the Wii Remote's.
+- On a screen that refreshes less than 60 times a second (a handheld at 40 Hz, a television at 50 or 30), the game goes at its own speed.
+  It went slower, at the pace of the screen.
 
 ## 1.0.0
 

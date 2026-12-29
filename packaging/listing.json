@@ -6,7 +6,7 @@
   "game": "Mario Super Sluggers",
   "igdb_id": "3987",
   "game_year": "2008",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "assets": {
     "linux": "sluggers-recomp-*-linux-x86_64.AppImage",
     "win": "sluggers-recomp-*-windows-x86_64.zip"
