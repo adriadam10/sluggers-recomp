@@ -1,0 +1,453 @@
+# The four practices of fielding, one after another, by the menus: high balls, low ones and their throw to first, those caught with a
+# jump, and with things thrown at the fielder. Each ends with what is said of it, and a menu whose first choice is the next practice.
+until CStartupTask
+A
+until COpMovieTask
+run 60
+A
+until CTitleTask
+run 300
+AB
+until CFileSelTask
+run 60
+0.5/0.5
+A
+run 60
+0.42/0.53
+run 20
+A
+until CMainSelModeTask
+run 300
+A
+run 120
+0.5/0.76
+run 60
+A
+until CTrainingMenuTask
+run 200
+0.45/0.58
+run 30
+A
+run 200
+0.29/0.76
+run 30
+A
+until CGmainTask
+run 500
++
+run 200
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+run 400
+shot scratchpad/tmp/fielding-1.png
+A
+run 150
+A
+run 300
++
+run 200
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+run 400
+shot scratchpad/tmp/fielding-2.png
+A
+run 150
+A
+run 300
++
+run 200
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+run 400
+shot scratchpad/tmp/fielding-3.png
+A
+run 150
+A
+run 300
++
+run 200
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+defend
+run 30
+run 400
+shot scratchpad/tmp/fielding-4.png
+A
+run 150
+run 400
+shot scratchpad/tmp/fielding-over.png
+exit

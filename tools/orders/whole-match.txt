@@ -1,0 +1,33 @@
+# From nothing to a match of the first player against the console: the one the title shows, which is made to be a real
+# one (it would end after an inning) with the first remote in the first team (Sys::CGameSetting, +24). Its teams and
+# stadium are drawn by lot, but are the same in every run. It is of one inning (+10; the menus' are of 5), and ends too when
+# a team is 10 runs ahead (+9).
+until CStartupTask
+A
+until COpMovieTask
+run 60
+A
+until CTitleTask
+run 60
+until CPlayDemoTask
+keep *80795A98+5 00
+keep *807956C0+24 00
+keep *807956C0+9 0101
+run 300
+keep off
+run 60
+A
+run 60
+A
+run 60
+A
+run 240
+# Played by the script: it bats when the ball is 5 metres from the plate, and pitches when none has come for a while.
+loop !CGm2d_bb_ResultTask: when 8079442C 172 > 18 300, when 8079442C 172 < 16 260, when 8079442C 172 < 5 60, A 3, run 20, B 20
+# (The runs of each team, all and by inning.)
+peek *80794C7C+4 10
+peek *80794C7C+30 10
+sum
+run 200
+shot scratchpad/tmp/match-over.png
+exit

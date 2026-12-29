@@ -1,0 +1,5 @@
+*.spv binary
+# Shell scripts run on Linux as they are: never with Windows line ends.
+*.sh text eol=lf
+*.xz binary
+*.ttf binary

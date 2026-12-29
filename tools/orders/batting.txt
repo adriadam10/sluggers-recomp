@@ -1,0 +1,65 @@
+# From nothing to the end of the first practice of batting, by the menus: five balls hit, and what is said of it.
+until CStartupTask
+A
+until COpMovieTask
+run 60
+A
+until CTitleTask
+run 300
+AB
+until CFileSelTask
+run 60
+0.5/0.5
+A
+run 60
+0.42/0.53
+run 20
+A
+until CMainSelModeTask
+run 300
+A
+run 120
+0.5/0.76
+run 60
+A
+until CTrainingMenuTask
+run 200
+0.345/0.56
+run 20
+A
+run 300
+0.29/0.76
+run 20
+A
+until CGmainTask
+run 500
++
+run 200
+when 8079442C 172 > 18 300
+when 8079442C 172 < 16 400
+when 8079442C 172 < 2.5 90
+A 3
+run 150
+when 8079442C 172 > 18 300
+when 8079442C 172 < 16 400
+when 8079442C 172 < 2.5 90
+A 3
+run 150
+when 8079442C 172 > 18 300
+when 8079442C 172 < 16 400
+when 8079442C 172 < 2.5 90
+A 3
+run 150
+when 8079442C 172 > 18 300
+when 8079442C 172 < 16 400
+when 8079442C 172 < 2.5 90
+A 3
+run 150
+when 8079442C 172 > 18 300
+when 8079442C 172 < 16 400
+when 8079442C 172 < 2.5 90
+A 3
+run 150
+run 300
+shot scratchpad/tmp/batting-over.png
+exit

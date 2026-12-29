@@ -1,0 +1,222 @@
+# From nothing to the end of a minigame by the menus: Barrel Batter, with buttons. Down has the ball tossed, and A bats it.
+until CStartupTask
+A
+until COpMovieTask
+run 60
+A
+until CTitleTask
+run 300
+AB
+until CFileSelTask
+run 60
+0.5/0.5
+A
+run 60
+0.42/0.53
+run 20
+A
+until CMainSelModeTask
+run 300
+A
+run 120
+0.68/0.37
+run 20
+A
+until CMainSelStadiumTask
+run 200
+0.85/0.3
+run 30
+A
+until CMainSelSetumeiTask
+run 200
+0.75/0.81
+run 20
+A
+until CMiniCharaTask
+run 200
+0.2/0.46
+run 20
+A
+run 150
+0.75/0.82
+run 20
+A
+run 150
+A
+until CMiniRuleTask
+run 200
+0.905/0.82
+run 20
+A
+run 100
+A
+until CMiniSetumeiTask
+run 150
+0.5/0.82
+run 20
+A
+until CMiniRockCamera
+run 500
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+d 3
+run 20
+A 3
+run 45
+run 300
+shot scratchpad/tmp/barrels-over.png
+exit

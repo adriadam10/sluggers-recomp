@@ -1,0 +1,67 @@
+# From nothing to the final score of an exhibition by the menus, as a player gets there: the save in the second file,
+# Exhibition, Mario Stadium, the teams as they come and drawn by lot, and Start. Of one inning, for it to take less, and it
+# ends too when a team is 10 runs ahead (+142 and +162 of the score; the menus' are of 5). With tools/real.sh, the same with a
+# real keyboard or gamepad.
+until CStartupTask
+A
+until COpMovieTask
+run 60
+A
+until CTitleTask
+run 300
+AB
+until CFileSelTask
+run 60
+0.5/0.5
+A
+run 60
+0.42/0.53
+run 20
+A
+until CMainSelModeTask
+run 200
+A
+run 60
+0.32/0.36
+run 20
+A
+run 320
+A
+run 150
+0.73/0.79
+run 10
+A
+until CExhiCaptainTask
+run 200
+A
+run 90
+A
+run 90
+A
+run 90
+A
+until CMemberSelectTask
+run 200
+A
+run 90
+A
+until COrderSelectTask
+run 90
+A
+until CGameSettingTask
+run 120
+A
+until CBBmainTask
+run 440
+# Before the first pitch.
+poke *80794C7C+142 0104
+poke *80794C7C+162 0A
+# Played by the script: it bats when the ball is 5 metres from the plate, pitches when none has come for a while, and defends.
+loop !CGm2d_bb_ResultTask: when 8079442C 172 > 18 300, when 8079442C 172 < 16 130, defend, when 8079442C 172 < 16 130, defend, when 8079442C 172 < 5 60, A 3, run 50, B 20, defend, run 20, defend
+# (The runs of each team, all and by inning.)
+peek *80794C7C+4 10
+peek *80794C7C+30 10
+sum
+run 200
+shot scratchpad/tmp/exhibition-over.png
+exit

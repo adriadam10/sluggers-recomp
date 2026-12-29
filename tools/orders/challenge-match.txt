@@ -1,0 +1,78 @@
+# Challenge's match against Bowser Jr. in the first area, from a save with a few players recruited (DATA/nand): two more are
+# recruited and the meeting is made to happen by writing them, as walking into him would do. With fewer than two to go with the
+# captain, the game draws lots for them for ever, here and on the console.
+# It is lost by 1-0 with runners on second and third and two out: a star swing (A and B) knocks the fielders down, and both
+# score with B held. The area is then won: its byte (*80795340+595) goes from 2 to 1.
+until CStartupTask
+A
+until COpMovieTask
+run 60
+A
+until CTitleTask
+run 300
+AB
+until CFileSelTask
+run 60
+0.5/0.5
+A
+run 60
+0.42/0.53
+run 20
+A
+until CMainSelModeTask
+run 300
+0.5/0.37
+run 20
+A
+run 200
+0.5/0.79
+run 20
+A
+run 300
+poke *80795340+38 02
+poke *80795340+39 02
+poke *80795340+595 02
+poke *80794F9C+229 01
+run 60
+loop !CharaSel: A, run 45
+run 90
+0.425/0.585
+run 20
+A
+run 90
+0.6/0.46
+run 30
+A
+until CBBmainTask
+run 300
+A
+run 150
+A
+run 650
+A
+run 100
+A
+run 60
+when 8079442C 172 > 16 300
+when 8079442C 172 < 15 500
+when 8079442C 172 < 3 120
+AB 3
+run 40
+B 500
+until CChalleMainTask
+run 300
+A
+run 120
+A
+run 120
+A
+run 120
+A
+run 120
+A
+run 120
+A
+run 120
+peek *80795340+595 08
+shot scratchpad/tmp/challenge-match.png
+exit

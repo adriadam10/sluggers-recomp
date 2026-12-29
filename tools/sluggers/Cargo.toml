@@ -1,0 +1,9 @@
+[package]
+name = "sluggers"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+sluggers-code = { path = "../../crates/code" }
+wii-library.workspace = true

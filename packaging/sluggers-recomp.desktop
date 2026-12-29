@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Mario Super Sluggers
+Exec=sluggers-game
+Icon=sluggers-recomp
+Categories=Game;
+Terminal=false
+StartupWMClass=sluggers-recomp

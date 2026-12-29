@@ -1,0 +1,20 @@
+# What a player presses here, for tools/real.sh (recomp-wii's tools/real.py). As in crates/menu/src/controls.rs.
+own = ["defend"]
+
+[keyboard]
+A = "space"
+B = "Shift_L"
+2 = "q"
+1 = "1"
+"+" = "Escape"
+"-" = "Tab"
+u = "w"
+d = "s"
+l = "a"
+r = "d"
+
+[gamepad]
+A = "BTN_A"
+B = "BTN_B"
+2 = "BTN_Y"
+"+" = "BTN_START"

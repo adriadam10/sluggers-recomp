@@ -1,0 +1,14 @@
+# From nothing to the title, with a save (with none, the game asks about it first and the film does not start). Its sums of the memory are
+# the same in every run (tools/live.sh run).
+until CStartupTask
+sum
+A
+until COpMovieTask
+run 60
+sum
+A
+until CTitleTask
+run 300
+sum
+shot scratchpad/tmp/title.png
+exit

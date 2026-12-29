@@ -1,0 +1,9 @@
+[package]
+name = "sluggers-menu"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+wii-menu.workspace = true
+wii-settings.workspace = true

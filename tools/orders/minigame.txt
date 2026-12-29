@@ -1,0 +1,92 @@
+# From nothing to the end of a minigame by the menus: Gem Catchers, with buttons and the easiest level.
+until CStartupTask
+A
+until COpMovieTask
+run 60
+A
+until CTitleTask
+run 300
+AB
+until CFileSelTask
+run 60
+0.5/0.5
+A
+run 60
+0.42/0.53
+run 20
+A
+until CMainSelModeTask
+run 300
+A
+run 120
+0.68/0.37
+run 20
+A
+until CMainSelStadiumTask
+run 200
+A
+until CMainSelSetumeiTask
+run 200
+A
+until CMiniCharaTask
+run 200
+0.2/0.46
+run 20
+A
+run 150
+0.75/0.82
+run 20
+A
+run 150
+A
+until CMiniRuleTask
+run 200
+A
+run 250
+0.905/0.82
+run 20
+A
+until CMiniSetumeiTask
+run 200
+shot scratchpad/tmp/minigame-styles.png
+0.5/0.82
+run 20
+A
+until CMiniJewelKnockCamera
+# How each player holds the remote: 1, sideways.
+peek *807956C0+58 4
+ld 25
+ru 25
+A 3
+run 500
+r 40
+l 40
+A 3
+run 200
+ld 25
+ru 25
+A 3
+run 500
+r 40
+l 40
+A 3
+run 200
+ld 25
+ru 25
+A 3
+run 500
+r 40
+l 40
+A 3
+run 200
+ld 25
+ru 25
+A 3
+run 500
+r 40
+l 40
+A 3
+run 200
+# Over: the game says so.
+shot scratchpad/tmp/minigame-over.png
+exit

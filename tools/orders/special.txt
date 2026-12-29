@@ -1,0 +1,326 @@
+# The three special practices, one after another, by the menus: an item thrown at the fielders after a hit, a friends' throw that puts the
+# batter out at second, and a friends' jump over the wall, three times each. It ends with what is said of the last one.
+# Made of the log of a run (tools/orders-of-log.py): the fielder runs by what was seen then, and each has to be done for the next to begin.
+until CStartupTask
+A
+until COpMovieTask
+run 60
+A
+until CTitleTask
+run 300
+AB
+until CFileSelTask
+run 60
+0.5/0.5
+A
+run 60
+0.42/0.53
+run 20
+A
+until CMainSelModeTask
+run 300
+A
+run 120
+0.5/0.76
+run 60
+A
+until CTrainingMenuTask
+run 200
+0.655/0.56
+run 30
+A
+run 200
+0.36/0.75
+run 60
+A
+until CGmainTask
+run 500
++
+run 207
+when 8079442C 172 > 16 400
+when 8079442C 172 < 15 400
+when 8079442C 172 < 2.5 120
+A 3
+run 25
+B 3
+run 180
+when 8079442C 172 > 16 400
+when 8079442C 172 < 15 400
+when 8079442C 172 < 2.5 120
+A 3
+run 25
+B 3
+run 180
+when 8079442C 172 > 16 400
+when 8079442C 172 < 15 400
+when 8079442C 172 < 2.5 120
+A 3
+run 25
+B 3
+run 547
+A
+run 150
+A
+run 507
+A
+run 300
++
+run 224
+lean0/-1
+run 2
+lean-1/0
+run 36
+lean-1/1
+run 2
+lean-1/0
+run 2
+lean-1/1
+run 2
+lean-1/0
+run 2
+lean-1/1
+run 2
+lean-1/0
+run 2
+lean-1/1
+run 2
+lean-1/0
+run 2
+lean-1/1
+run 2
+lean-1/0
+run 2
+lean-1/1
+run 28
+lean0/1
+run 2
+lean-1/1
+run 18
+lean-1/0
+run 2
+lean0/1
+AB 3
+lean0/1 1
+run 1
+A 1
+run 1
+A 1
+run 29
+lean0/0
+run 56
+lean-1/-1
+run 6
+lean0/-1
+run 2
+lean1/-1
+run 12
+lean0/0
+run 150
+lean0/0
+run 218
+lean0/-1
+run 2
+lean-1/0
+run 38
+lean-1/1
+run 2
+lean-1/0
+run 2
+lean-1/1
+run 2
+lean-1/0
+run 2
+lean-1/1
+run 2
+lean-1/0
+run 2
+lean-1/1
+run 2
+lean-1/0
+run 2
+lean-1/1
+run 2
+lean-1/0
+run 2
+lean-1/1
+run 24
+lean0/1
+run 2
+lean-1/1
+run 22
+lean-1/0
+run 2
+lean0/1
+AB 3
+lean0/1 1
+run 1
+A 1
+run 1
+A 1
+run 29
+lean0/0
+run 56
+lean-1/-1
+run 6
+lean0/-1
+run 2
+lean1/-1
+run 12
+lean0/0
+run 148
+lean0/0
+run 218
+lean0/-1
+run 2
+lean-1/0
+run 38
+lean-1/1
+run 2
+lean-1/0
+run 2
+lean-1/1
+run 2
+lean-1/0
+run 2
+lean-1/1
+run 2
+lean-1/0
+run 2
+lean-1/1
+run 2
+lean-1/0
+run 2
+lean-1/1
+run 2
+lean-1/0
+run 2
+lean-1/1
+run 24
+lean0/1
+run 2
+lean-1/1
+run 22
+lean-1/0
+run 2
+lean0/1
+AB 3
+lean0/1 1
+run 1
+A 1
+run 1
+A 1
+run 29
+lean0/0
+run 56
+lean-1/-1
+run 6
+lean0/-1
+run 2
+lean1/-1
+run 12
+lean0/0
+run 1399
+A
+run 507
+A
+run 300
++
+run 225
+lean-1/1 1
+run 93
+lean-1/0 1
+run 1
+lean-1/1 1
+run 1
+lean-1/0 1
+run 1
+lean-1/1 1
+run 1
+lean-1/0 1
+run 1
+lean-1/1 1
+run 1
+lean-1/0 1
+run 1
+lean-1/1 1
+run 1
+lean1/-1 1
+run 1
+lean-1/1 1
+run 1
+lean0/0 1
+run 27
+lean0/0 1
+A 1
+A 1
+lean0/-1 1
+run 31
+lean0/0 1
+lean0/0 1
+run 426
+lean-1/1 1
+run 93
+lean-1/0 1
+run 1
+lean-1/1 1
+run 1
+lean-1/0 1
+run 1
+lean-1/1 1
+run 1
+lean-1/0 1
+run 1
+lean-1/1 1
+run 1
+lean-1/0 1
+run 1
+lean-1/1 1
+run 1
+lean1/-1 1
+run 1
+lean-1/1 1
+run 1
+lean0/0 1
+run 27
+lean0/0 1
+A 1
+A 1
+lean0/-1 1
+run 31
+lean0/0 1
+lean0/0 1
+run 426
+lean-1/1 1
+run 93
+lean-1/0 1
+run 1
+lean-1/1 1
+run 1
+lean-1/0 1
+run 1
+lean-1/1 1
+run 1
+lean-1/0 1
+run 1
+lean-1/1 1
+run 1
+lean-1/0 1
+run 1
+lean-1/1 1
+run 1
+lean1/-1 1
+run 1
+lean-1/1 1
+run 1
+lean0/0 1
+run 27
+lean0/0 1
+A 1
+A 1
+lean0/-1 1
+run 31
+lean0/0 1
+lean0/0 1
+run 414
+shot scratchpad/tmp/special-over.png
+exit
