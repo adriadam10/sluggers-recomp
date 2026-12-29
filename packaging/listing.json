@@ -4,6 +4,7 @@
   "repo": "https://github.com/adriadam10/sluggers-recomp",
   "origin": "wii",
   "game": "Mario Super Sluggers",
+  "igdb_id": "3987",
   "game_year": "2008",
   "version": "1.0.0",
   "assets": {
@@ -26,5 +27,14 @@
     "text"
   ],
   "ai_note": "Claude helped write the port, the tools and the docs",
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "links": [],
+  "pictures": {
+    "shots": [
+      "title.png",
+      "match4.png",
+      "match1.png",
+      "chara.png"
+    ]
+  }
 }
