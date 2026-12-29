@@ -56,6 +56,9 @@ play it by pointing and shaking instead.
 | Shake | | E | Left shoulder |
 | 1, −, + | +: time out | 1, Tab, Escape | +: Start |
 
+The game's pictures show the buttons of what you play with, and change with it; "Buttons shown", in the settings, keeps one kind. One
+that a gamepad does not have, as −, is shown as the Wii Remote's.
+
 A second gamepad is the second player's.
 
 ## Mods

@@ -2,6 +2,14 @@
 
 For players: what changed in each release.
 
+## Unreleased
+
+### Changes
+
+- The buttons in the game's pictures are those of what you play with: an Xbox, PlayStation, Nintendo Switch or Steam controller, or the
+  keyboard and mouse, and they change as you pick up another. In a match, where 2 and A change places, they are the ones to press.
+  "Buttons shown", in the settings and in the menu while playing, keeps one kind, or the Wii Remote's.
+
 ## 1.0.0
 
 **The first release: the game, native on Windows and Linux, from your own copy.** An exhibition match can be played from the menus to

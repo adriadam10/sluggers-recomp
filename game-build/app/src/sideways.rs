@@ -21,7 +21,7 @@
 //! whoever holds it sideways too. So whoever plays with buttons is not shown them.
 
 use crate::code::original;
-use std::sync::atomic::{AtomicU32, Ordering};
+use std::sync::atomic::{AtomicBool, AtomicU32, Ordering};
 use wii_input::{Remote, button};
 use wii_runtime::{Cpu, GuestFn, Mem};
 
@@ -30,6 +30,12 @@ pub const HOOKS: [(&str, GuestFn); 2] = [("minigame_styles", hle_minigame_styles
 
 /// The channels whose player plays with buttons, a bit each.
 static BUTTONS_ONLY: AtomicU32 = AtomicU32::new(0);
+/// Whether the first player's buttons are now those of a remote held sideways.
+static TURNED_NOW: AtomicBool = AtomicBool::new(false);
+
+pub fn turned_now() -> bool {
+    TURNED_NOW.load(Ordering::Relaxed)
+}
 
 /// The game's variables that lead to what is needed: they stay where they are.
 const SETTINGS: u32 = 0x8079_56C0;
@@ -170,6 +176,9 @@ pub fn held(mem: Mem, chan: u32, mut remote: Remote) -> Remote {
     choose(mem, chan);
     remote.buttons |= directions(remote.stick);
     let sideways = at(mem, MATCH_CONTROLS).is_some() && at(mem, SETTINGS).is_some_and(|settings| mem.r8(settings + HELD_SIDEWAYS + chan) != 0);
+    if chan == 0 {
+        TURNED_NOW.store(sideways, Ordering::Relaxed);
+    }
     if sideways {
         aim_in_practice(mem, chan);
         remote.buttons = turned(remote.buttons);

@@ -9,6 +9,7 @@
 
 #![cfg_attr(windows, windows_subsystem = "windows")]
 
+mod buttons;
 mod code;
 mod fielding;
 mod hooks;
@@ -132,7 +133,10 @@ fn main() -> AnyResult<()> {
         wii_orders::start(orders, mem, TOLD).map_err(|e| format!("{}: {e}", orders.display()))?;
     }
     let _ = wii_hw::EXIT.set(wii_render::exit);
-    wii_menu::pause::install(&places::manifest(), data.join("settings.ini"), settings.clone(), |changed| sound::set_volume(changed.volume as f32 / 100.0))?;
+    wii_menu::pause::install(&places::manifest(), data.join("settings.ini"), settings.clone(), |changed| {
+        sound::set_volume(changed.volume as f32 / 100.0);
+        wii_input::show_buttons(changed.buttons);
+    })?;
     let mut window = window(&settings, &data, disc.join("files"));
     window.settings.frame_log = options.frame_log;
     let (display, mut sink) = wii_render::create(window)?;
@@ -141,9 +145,10 @@ fn main() -> AnyResult<()> {
     eprintln!("[language] the game starts in {language}, the console's number for it (the settings say {}, the system {system:?})", settings.language);
     let paths = Paths { disc, nand: data.join("nand"), save_backups: None, language: Some(language), surround: Surround::Off };
     wii_hw::install(mem, GUEST_OS, paths, || {})?;
+    wii_hw::set_texture_replacements(Some(wii_render::buttons::install(buttons::BUTTONS)?));
     sound::start(settings.volume as f32 / 100.0, options.dump_audio.as_deref())?;
     // The second player: a second gamepad, while one is connected.
-    wii_input::configure(sluggers_menu::controls::controls());
+    wii_input::configure(wii_settings::InputSettings { prompts: settings.buttons, ..sluggers_menu::controls::controls() });
     let mut pictures = options.orders.as_ref().map(|_| wii_orders::Pictures::default());
     wii_hw::set_frame_sink(Box::new(move |mut frame| {
         // When the console would show it, for the window to show each as long as the others.
